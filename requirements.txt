@@ -1,0 +1,7 @@
+Telethon>=1.44,<2
+tzdata>=2025.2
+qrcode[pil]>=8.0
+openpyxl>=3.1
+rich>=13.0
+# Необов'язково: Parquet-файли в папці bi/ (інакше створюються лише CSV)
+# pyarrow>=15

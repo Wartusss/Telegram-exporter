@@ -1,0 +1,21 @@
+# Скопіюйте у config.toml. Параметри командного рядка мають пріоритет над цим файлом.
+# Ключі = назви опцій без "--" (дефіс або підкреслення). Секрети (API_ID/API_HASH) сюди НЕ пишіть — використовуйте .env.
+
+channel = ["@kse_institute"]      # один або кілька каналів; для кількох створюється порівняльний звіт
+from_date = "90d"                 # YYYY-MM-DD, Nd (останні N днів) або "none" для всієї історії
+to_date = "today"
+timezone = "Europe/Kyiv"
+out = "exports"
+
+# Швидкість і навантаження на API
+max_post_stats = 250              # макс. запитів детальної статистики постів за запуск (0 = без ліміту)
+refresh_days = 7                  # пости молодші за N днів оновлюються щоразу, старі з наявними деталями — ні
+detail_min_interval_hours = 6     # не оновлювати деталі поста частіше, ніж раз на N годин
+skip_zoom_graphs = false
+skip_media = false
+skip_discussion_media = false
+
+# Результати
+report_formats = "html,xlsx,md"   # або "none"
+skip_bi = false
+redact = false                    # додатково створити consolidated_redacted.json без приватних даних
